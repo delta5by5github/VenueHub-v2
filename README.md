@@ -4,7 +4,6 @@
 
 This project enhances the citizen-facing community hall booking platform under the VenueHub framework. The focus is to simplify the UI/UX, introduce real-time booking visibility, and improve the overall workflow for hall reservations. It also includes an admin dashboard to help urban local bodies manage facilities more effectively.
 
-<img width="782" alt="image" src="https://github.com/user-attachments/assets/0b3500ef-7da0-4c2c-9b50-644533ff422f" />
 
 ---
 
@@ -40,7 +39,7 @@ This project enhances the citizen-facing community hall booking platform under t
 
 A working prototype of the dashboard UI has been built using [V0.dev](https://v0.dev/), showcasing the interface for hall browsing, real-time availability, and booking steps.
 
-🔗 **[View UI Prototype](https://kzmjjqtn8im8ljrw7lg7.lite.vusercontent.net)**
+🔗 
 
 ---
 
@@ -56,18 +55,10 @@ A working prototype of the dashboard UI has been built using [V0.dev](https://v0
 
 ## 📖 How to Run
 
-```bash
-git clone https://github.com/ManoharBari/VenueHub.git
-cd upyog
+```
+download
 npm install
 npm run dev
 ```
 
 ---
-
-## 🧑‍💻 Author
-
-**Manohar Kale**
-Full Stack Developer – MERN | CivicTech Contributor
-
-🔗 [GitHub](https://github.com/manoharbari) • [LinkedIn](https://linkedin.com/in/manohar-kale)
